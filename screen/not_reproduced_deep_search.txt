@@ -1,0 +1,7 @@
+7. Not-reproduced groups, wider search: free line through the ten dots (drawing order and reversed) at strides 1-20 over the first 40000 draws of seed 5489, and through the sorted dots against sorted windows of 30000 draws
+   green  cp173: best residual 0.508 % (stride 10); sorted 0.103 %
+   green  cp174: best residual 0.943 % (stride 8); sorted 0.389 %
+   green  cp175: best residual 0.499 % (stride 20); sorted 0.157 %
+   yellow cp173: best residual 1.170 % (stride 1); sorted 0.369 %
+   yellow cp174: best residual 0.817 % (stride 6); sorted 0.268 %
+   yellow cp175: best residual 1.574 % (stride 5); sorted 0.393 %

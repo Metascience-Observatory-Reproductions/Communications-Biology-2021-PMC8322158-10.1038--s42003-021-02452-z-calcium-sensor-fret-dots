@@ -1,0 +1,7 @@
+rngdetect screen of screen/unmatched_groups.csv
+  input: the six dot groups of Figure 1d that no seed-5489 window reproduces (green and yellow cp173, cp174, cp175;
+         ten dot heights in PDF points each, in drawing order)
+  command: python -m rngdetect.cli screen unmatched_groups.csv --deep --jobs 1   (CPU; main index, matchers ordered, sorted, trend)
+  rngdetect version 0.1.0; main index of 32038 streams, 1105 seeds
+  sequences tested: 6
+  hits: none (every sequence clean)

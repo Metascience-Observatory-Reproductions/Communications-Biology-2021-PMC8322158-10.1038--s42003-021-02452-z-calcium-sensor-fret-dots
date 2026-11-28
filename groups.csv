@@ -1,0 +1,7 @@
+colour,variant,seed,generator,first_draw,n,lo,hi
+green,cp157,5489,uniform,1176,10,0.600,11.864
+green,cp176,5489,uniform,442,10,4.500,9.105
+green,cp177,5489,uniform,117,10,5.512,10.030
+yellow,cp157,5489,uniform,1098,10,23.070,29.523
+yellow,cp176,5489,uniform,455,10,23.778,43.465
+yellow,cp177,5489,uniform,260,10,32.123,41.897
